@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "locatairecloud",
+  "version": "1.0.0",
+  "description": "Connecte un bot Rakazo à LocataireCloud (gestion locative française) via MCP : parc, loyers, relocation, incidents et états des lieux.",
+  "author": {
+    "name": "Pixel Estate Partners LLC",
+    "email": "contact@locataire.live",
+    "url": "https://www.locataire.live"
+  },
+  "homepage": "https://www.locataire.live/developers",
+  "repository": "https://github.com/michaFry/locatairecloud-rakazo-plugin",
+  "keywords": [
+    "locatairecloud",
+    "gestion-locative",
+    "mcp",
+    "immobilier",
+    "bailleur",
+    "france"
+  ]
+}

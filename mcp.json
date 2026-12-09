@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "locatairecloud": {
+      "type": "streamable-http",
+      "url": "https://www.locataire.live/api/v1/mcp"
+    }
+  }
+}
