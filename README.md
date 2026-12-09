@@ -1,0 +1,1 @@
+# locatairecloud-rakazo-plugin
